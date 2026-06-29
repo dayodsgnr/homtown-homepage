@@ -40,6 +40,7 @@ img {
     align-items: center;
     background-image: url("images/torshov.jpg");
     background-size: cover;
+    background-position: center;
     height: 440px;
     margin-bottom: auto 0;
 }
